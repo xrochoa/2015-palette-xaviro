@@ -1,0 +1,9 @@
+{
+  "name": "2015-palette-xaviro",
+  "version": "1.0.0",
+  "description": "A 52-color palette for FridgeBinge",
+  "scripts": {
+    "start": "npx serve src"
+  },
+  "license": "MIT"
+}
